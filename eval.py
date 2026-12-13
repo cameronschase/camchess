@@ -2,7 +2,6 @@
 Docstring for eval.py
 This class is everything that has to do with calculating the evaluation of a position on the board.
 Cameron Chase
-cameron.chase@gmail.com
 December 31, 2025
 '''
 

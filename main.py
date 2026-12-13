@@ -2,7 +2,6 @@
 Docstring for main
 This runs everything from GUI in a root window
 Cameron Chase
-cameron.chase@gmail.com
 December 31, 2025
 '''
 

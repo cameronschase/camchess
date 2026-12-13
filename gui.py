@@ -2,7 +2,6 @@
 Docstring for gui
 This file is the majority of the work, creating a GUI for the game
 Cameron Chase
-cameron.chase@gmail.com
 December 31, 2025
 '''
 

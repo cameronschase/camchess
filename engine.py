@@ -2,7 +2,6 @@
 Docstring for engine.py
 This file is everything that has to do with the engine (computer) including the MiniMax algorithm with alpha-beta pruning implemented for optimal decision making.
 Cameron Chase
-cameron.chase@gmail.com
 December 31, 2025
 '''
 
